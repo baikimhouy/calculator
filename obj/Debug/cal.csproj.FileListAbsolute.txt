@@ -1,0 +1,11 @@
+D:\Houy\C#\cal\bin\Debug\cal.exe.config
+D:\Houy\C#\cal\bin\Debug\cal.exe
+D:\Houy\C#\cal\bin\Debug\cal.pdb
+D:\Houy\C#\cal\obj\Debug\cal.csproj.AssemblyReference.cache
+D:\Houy\C#\cal\obj\Debug\cal.Form1.resources
+D:\Houy\C#\cal\obj\Debug\cal.Properties.Resources.resources
+D:\Houy\C#\cal\obj\Debug\cal.csproj.GenerateResource.cache
+D:\Houy\C#\cal\obj\Debug\cal.csproj.CoreCompileInputs.cache
+D:\Houy\C#\cal\obj\Debug\cal.exe
+D:\Houy\C#\cal\obj\Debug\cal.pdb
+D:\Houy\C#\cal\obj\Debug\cal.exe.config
